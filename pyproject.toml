@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tool-calling-lab"
+version = "0.1.0"
+description = "A minimal demonstration of Groq tool-calling orchestration"
+requires-python = ">=3.11"
+dependencies = [
+    "groq",
+    "python-dotenv",
+]
+
+[tool.setuptools]
+py-modules = []
